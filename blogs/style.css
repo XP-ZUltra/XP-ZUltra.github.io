@@ -13,3 +13,11 @@ body{
     font-size:4vw;
     margin:0;
 }
+.自己紹介{
+    border: 3px solid rgb(0,195,255);
+    border-radius:20px;
+    text-align:center;
+}
+.自己紹介 img,div{
+    width:80%;
+}
